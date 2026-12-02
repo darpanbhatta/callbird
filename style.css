@@ -63,3 +63,6 @@ footer a { margin-right: 16px; }
 .price p { color: var(--muted); font-size: 15px; }
 .help { background: #fff; margin-top: 40px; }
 .help p { margin: 6px 0 0; }
+
+/* Long email addresses wrap instead of running off narrow screens. */
+.button { max-width: 100%; overflow-wrap: anywhere; text-align: center; }
